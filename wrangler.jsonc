@@ -1,0 +1,7 @@
+{
+  "name": "codex-api",
+  "main": "worker.js",
+  "compatibility_date": "2026-06-01",
+  "account_id": "b068ae1f6db6c55cab4d3cab39770c8c",
+  "workers_dev": true
+}
